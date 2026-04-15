@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+.streamlit/
+models/artifacts/*.pkl
+models/artifacts/*.json
+models/artifacts/*.csv
