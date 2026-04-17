@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kidney Disease Detection System (ML + Streamlit)
 
 A portfolio-ready disease prediction platform built with Python, machine learning, and Streamlit. The project is designed around a **CKD-first workflow**, with chronic kidney disease detection as the main module and additional disease predictors included as lighter secondary features.
@@ -162,3 +163,6 @@ The app bootstraps model artifacts inside `models/artifacts/` the first time it 
 - polished frontend presentation
 - practical batch-scoring workflow
 
+=======
+# NephroPredict-AI
+>>>>>>> 3be63159bed2c52ef5ed19fc07721628d47c6274
